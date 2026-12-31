@@ -1,0 +1,306 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		24A100030000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 24A100020000000000000001 /* Assets.xcassets */; };
+		24A100030000000000000011 /* JavaWebRadioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A100020000000000000011 /* JavaWebRadioApp.swift */; };
+		24A100030000000000000012 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A100020000000000000012 /* Theme.swift */; };
+		24A100030000000000000013 /* Station.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A100020000000000000013 /* Station.swift */; };
+		24A100030000000000000014 /* FavoritesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A100020000000000000014 /* FavoritesStore.swift */; };
+		24A100030000000000000015 /* RadioBrowserAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A100020000000000000015 /* RadioBrowserAPI.swift */; };
+		24A100030000000000000016 /* RadioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A100020000000000000016 /* RadioPlayer.swift */; };
+		24A100030000000000000017 /* StationRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A100020000000000000017 /* StationRowView.swift */; };
+		24A100030000000000000018 /* PlayerBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A100020000000000000018 /* PlayerBarView.swift */; };
+		24A100030000000000000019 /* DiscoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A100020000000000000019 /* DiscoverView.swift */; };
+		24A10003000000000000001A /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A10002000000000000001A /* FavoritesView.swift */; };
+		24A10003000000000000001B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A10002000000000000001B /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		24A100010000000000000001 /* JavaWebRadio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JavaWebRadio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		24A100020000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		24A100020000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		24A100020000000000000003 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Preview Assets.xcassets"; path = "Preview Content/Preview Assets.xcassets"; sourceTree = "<group>"; };
+		24A100020000000000000011 /* JavaWebRadioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JavaWebRadioApp.swift; sourceTree = "<group>"; };
+		24A100020000000000000012 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		24A100020000000000000013 /* Station.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Station.swift; sourceTree = "<group>"; };
+		24A100020000000000000014 /* FavoritesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesStore.swift; sourceTree = "<group>"; };
+		24A100020000000000000015 /* RadioBrowserAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioBrowserAPI.swift; sourceTree = "<group>"; };
+		24A100020000000000000016 /* RadioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioPlayer.swift; sourceTree = "<group>"; };
+		24A100020000000000000017 /* StationRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationRowView.swift; sourceTree = "<group>"; };
+		24A100020000000000000018 /* PlayerBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerBarView.swift; sourceTree = "<group>"; };
+		24A100020000000000000019 /* DiscoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverView.swift; sourceTree = "<group>"; };
+		24A10002000000000000001A /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		24A10002000000000000001B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		24A10001000000000000000B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		24A100010000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				24A100010000000000000004 /* JavaWebRadio */,
+				24A100010000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		24A100010000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				24A100010000000000000001 /* JavaWebRadio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		24A100010000000000000004 /* JavaWebRadio */ = {
+			isa = PBXGroup;
+			children = (
+				24A100020000000000000011 /* JavaWebRadioApp.swift */,
+				24A10002000000000000001B /* ContentView.swift */,
+				24A100020000000000000019 /* DiscoverView.swift */,
+				24A10002000000000000001A /* FavoritesView.swift */,
+				24A100020000000000000017 /* StationRowView.swift */,
+				24A100020000000000000018 /* PlayerBarView.swift */,
+				24A100020000000000000013 /* Station.swift */,
+				24A100020000000000000015 /* RadioBrowserAPI.swift */,
+				24A100020000000000000016 /* RadioPlayer.swift */,
+				24A100020000000000000014 /* FavoritesStore.swift */,
+				24A100020000000000000012 /* Theme.swift */,
+				24A100020000000000000001 /* Assets.xcassets */,
+				24A100020000000000000003 /* Preview Assets.xcassets */,
+				24A100020000000000000002 /* Info.plist */,
+			);
+			path = JavaWebRadio;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		24A100010000000000000009 /* JavaWebRadio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24A10001000000000000000E /* Build configuration list for PBXNativeTarget "JavaWebRadio" */;
+			buildPhases = (
+				24A10001000000000000000A /* Sources */,
+				24A10001000000000000000B /* Frameworks */,
+				24A10001000000000000000C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JavaWebRadio;
+			productName = JavaWebRadio;
+			productReference = 24A100010000000000000001 /* JavaWebRadio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		24A100010000000000000008 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					24A100010000000000000009 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 24A10001000000000000000D /* Build configuration list for PBXProject "JavaWebRadio" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 24A100010000000000000002;
+			productRefGroup = 24A100010000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				24A100010000000000000009 /* JavaWebRadio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		24A10001000000000000000C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24A100030000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		24A10001000000000000000A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24A100030000000000000011 /* JavaWebRadioApp.swift in Sources */,
+				24A10003000000000000001B /* ContentView.swift in Sources */,
+				24A100030000000000000019 /* DiscoverView.swift in Sources */,
+				24A10003000000000000001A /* FavoritesView.swift in Sources */,
+				24A100030000000000000017 /* StationRowView.swift in Sources */,
+				24A100030000000000000018 /* PlayerBarView.swift in Sources */,
+				24A100030000000000000013 /* Station.swift in Sources */,
+				24A100030000000000000015 /* RadioBrowserAPI.swift in Sources */,
+				24A100030000000000000016 /* RadioPlayer.swift in Sources */,
+				24A100030000000000000014 /* FavoritesStore.swift in Sources */,
+				24A100030000000000000012 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		24A10001000000000000000F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		24A100010000000000000010 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		24A100010000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"JavaWebRadio/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JavaWebRadio/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = JavaWebRadio;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fulong97.JavaWebRadio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		24A100010000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"JavaWebRadio/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JavaWebRadio/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = JavaWebRadio;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fulong97.JavaWebRadio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		24A10001000000000000000D /* Build configuration list for PBXProject "JavaWebRadio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24A10001000000000000000F /* Debug */,
+				24A100010000000000000010 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24A10001000000000000000E /* Build configuration list for PBXNativeTarget "JavaWebRadio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24A100010000000000000011 /* Debug */,
+				24A100010000000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 24A100010000000000000008 /* Project object */;
+}
