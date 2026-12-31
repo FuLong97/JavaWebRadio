@@ -50,3 +50,9 @@ favorites.json
 /INSTALLATION.txt
 /Start-JavaWebRadio.cmd
 /checks/verification-results.txt
+
+### Xcode / iOS ###
+ios/**/xcuserdata/
+ios/**/*.xcuserstate
+ios/**/DerivedData/
+ios/**/.DS_Store
